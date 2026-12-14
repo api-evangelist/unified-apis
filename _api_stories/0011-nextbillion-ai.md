@@ -1,8 +1,8 @@
 ---
-title: 'Best MCP Servers for Logistics, Mapping, and Geospatial Data Integrations:
-  An Evaluation Guide'
-link: https://nextbillion.ai/blog/best-mcp-servers-logistics-mapping-geospatial-integrations
-published: '2026-11-25'
+title: 'MCP and Streamable HTTP: Enabling Remote Integrations for Distributed Fleet
+  Systems'
+link: https://nextbillion.ai/blog/mcp-streamable-http-remote-integrations-distributed-fleet-systems
+published: '2026-12-01'
 provider: nextbillion-ai
 repo: https://github.com/api-evangelist/nextbillion-ai
 domain: nextbillion.ai

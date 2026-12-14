@@ -1,7 +1,7 @@
 ---
-title: Choosing the right MCP software for your GTM stack | Cognism
-link: https://www.cognism.com/blog/choose-mcp-software-gtm
-published: '2026-09-22'
+title: 'MCP vs API: what it means for B2B data integration | Cognism'
+link: https://www.cognism.com/blog/mcp-vs-api-data-integration
+published: '2026-10-01'
 provider: cognism
 repo: https://github.com/api-evangelist/cognism
 domain: www.cognism.com
